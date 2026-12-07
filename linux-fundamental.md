@@ -6,7 +6,9 @@
 ### INTRODUCTION
 
 On first tryhackeMe about linux fundamental challenge i learned how to redirect, list, read, search, knowing who am i (sudo or root).
+
 ---
+
 ### Task1 
 
 <img src="Screenshot 2026-12-05 192323.png" alt="image">
